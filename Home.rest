@@ -1,4 +1,4 @@
-Welcome to the practice-ds-algo wiki!
+``Welcome to the practice-ds-algo wiki!
 
 PracticeDS-Algo---|
 ..................|--Algorithm-------|
@@ -7,7 +7,7 @@ PracticeDS-Algo---|
 ..................|..................|.............|--Binary
 ..................|..................|             
 ..................|..................|--Sorting----|
-                  |                  |             |--Bubble
+                  |                  |             |--Bubble``
                   |                  |             |--Selection
                   |                  |             |--Insertion
                   |                  |             |--Merge
