@@ -1,12 +1,12 @@
 Welcome to the practice-ds-algo wiki!
 
-PracticeDS-Algo--|
-                  |--Algorithm-------|
-                  |                  |--Searching--|
-                  |                  |             |--Linear
-                  |                  |             |--Binary
-                  |                  |             
-                  |                  |--Sorting----|
+PracticeDS-Algo---|
+..................|--Algorithm-------|
+..................|..................|--Searching--|
+..................|..................|.............|--Linear
+..................|..................|.............|--Binary
+..................|..................|             
+..................|..................|--Sorting----|
                   |                  |             |--Bubble
                   |                  |             |--Selection
                   |                  |             |--Insertion
